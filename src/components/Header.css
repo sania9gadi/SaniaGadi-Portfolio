@@ -1,0 +1,123 @@
+/* 🌟 Header Styling */
+.header {
+  background: linear-gradient(90deg, #4f46e5, #9333ea, #ec4899);
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.25);
+  animation: slideDown 0.8s ease;
+}
+
+/* 🌟 Header Slide Animation */
+@keyframes slideDown {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* 🌟 Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🌟 Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo h1 {
+  font-size: 26px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  animation: gradientFlow 6s ease infinite;
+}
+
+.logo h1 span {
+  color: #facc15;
+  text-shadow: 0 0 8px #facc15aa;
+}
+
+/* 🌟 Logo Image */
+.logo-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #facc15;
+  box-shadow: 0px 0px 10px #facc1588;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.logo-img:hover {
+  transform: scale(1.1) rotate(3deg);
+  box-shadow: 0px 0px 20px #facc15aa;
+}
+
+/* 🌟 Navbar */
+.navbar {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Underline animation */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #facc15;
+  transition: width 0.3s ease;
+  box-shadow: 0px 0px 6px #facc15aa;
+}
+
+.navbar a:hover {
+  color: #facc15;
+}
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* 🌟 Resume Button */
+.resume-btn {
+  background: linear-gradient(90deg, #facc15, #f472b6);
+  color: #000;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.4s ease;
+  box-shadow: 0px 0px 10px #facc1588;
+}
+
+.resume-btn:hover {
+  background: linear-gradient(90deg, #60a5fa, #a78bfa);
+  color: #fff;
+  box-shadow: 0px 0px 20px #60a5fa88, 0px 0px 30px #a78bfa66;
+  transform: scale(1.05);
+}
+
+/* 🌟 Gradient Animation (Logo text) */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

@@ -1,0 +1,199 @@
+/* 🌌 Certifications Section */
+.certifications-section {
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #fff;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Futuristic background glows */
+.certifications-section::before,
+.certifications-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+.certifications-section::before {
+  top: -100px;
+  left: -150px;
+  width: 300px;
+  height: 300px;
+  background: #60a5fa44;
+}
+
+.certifications-section::after {
+  bottom: -120px;
+  right: -150px;
+  width: 350px;
+  height: 350px;
+  background: #facc1544;
+}
+
+.certifications-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🌟 Section Title */
+.section-title {
+  font-size: 38px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 6s infinite ease;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #d1d5db;
+  margin-bottom: 50px;
+}
+
+/* 🌟 Certifications Grid */
+.certifications-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* 🌟 Individual Card */
+.cert-card {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.6);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating Glow */
+.cert-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  padding: 2px;
+  background: linear-gradient(135deg, #60a5fa, #facc15, #a78bfa);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.cert-card:hover::before {
+  opacity: 1;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.7);
+}
+
+/* 🌟 Texts */
+.cert-title {
+  font-size: 20px;
+  color: #facc15;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.cert-org {
+  font-size: 16px;
+  color: #d1d5db;
+  margin-bottom: 8px;
+}
+
+.cert-year {
+  display: inline-block;
+  font-size: 14px;
+  color: #60a5fa;
+  margin-bottom: 10px;   /* नीचे space बढ़ा दिया */
+}
+
+/* 🌟 Button */
+.cert-info .btn {
+  margin-top: 10px; /* 👈 button को year से gap दिया */
+  display: inline-block;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0px 0px 10px #60a5fa55;
+}
+
+.cert-card .btn:hover {
+  background: linear-gradient(90deg, #facc15, #f472b6);
+  box-shadow: 0px 0px 18px #facc15aa;
+  transform: scale(1.05);
+}
+
+/* 🌟 Gradient Animation */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Layout inside card */
+.cert-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Left text */
+.cert-info {
+  flex: 1;
+}
+
+/* Right image */
+.cert-image img {
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.6);
+  transition: transform 0.3s ease;
+}
+
+.cert-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  cursor: pointer;
+}
+
+/* Modal Content */
+.modal-content img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}

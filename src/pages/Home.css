@@ -1,0 +1,161 @@
+/* 🌌 Home Section - AI Inspired */
+.home {
+  background: linear-gradient(135deg, #0f172a, #111827, #1e293b);
+  color: #e5e7eb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle animated particles (AI vibe) */
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.08;
+  animation: moveBg 20s linear infinite;
+}
+@keyframes moveBg {
+  from { background-position: 0 0; }
+  to { background-position: 1000px 1000px; }
+}
+
+/* 🌟 Container */
+.home-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🌟 Left Side Text */
+.home-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.home-text h2 {
+  font-size: 22px;
+  color: #38bdf8; /* Cyan */
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.8);
+}
+
+.home-text .name {
+  font-size: 52px;
+  font-weight: bold;
+  margin: 10px 0;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 5s ease infinite;
+  background-size: 300% 300%;
+}
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.home-text .role {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #facc15;
+  text-shadow: 0 0 10px rgba(250, 204, 21, 0.7);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.home-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #cbd5e1;
+}
+
+/* 🌟 Buttons - Futuristic */
+.home-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  background: rgba(99, 102, 241, 0.15);
+  color: #facc15;
+  padding: 12px 25px;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  border: 1px solid rgba(250, 204, 21, 0.5);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.4);
+}
+
+.btn:hover {
+  background: rgba(250, 204, 21, 0.2);
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.8);
+}
+
+.btn.secondary {
+  background: rgba(96, 165, 250, 0.1);
+  color: #60a5fa;
+  border: 1px solid rgba(96, 165, 250, 0.5);
+  box-shadow: 0 0 12px rgba(96, 165, 250, 0.4);
+}
+
+.btn.secondary:hover {
+  background: rgba(96, 165, 250, 0.2);
+  box-shadow: 0 0 20px rgba(96, 165, 250, 0.8);
+  color: #fff;
+}
+
+/* 🌟 Right Side Image - AI Glow */
+.home-img img {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.8),
+              0 0 40px rgba(167, 139, 250, 0.6);
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(56, 189, 248, 0.8), 0 0 40px rgba(167, 139, 250, 0.6); }
+  50% { box-shadow: 0 0 35px rgba(250, 204, 21, 0.9), 0 0 60px rgba(167, 139, 250, 0.8); }
+}
+/* Role Animation */
+.home-text .role {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #facc15;
+  text-shadow: 0 0 10px rgba(250, 204, 21, 0.7);
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #facc15; /* cursor effect */
+  animation: typing 4s steps(30, end), blink 0.7s step-end infinite alternate;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  from { border-color: transparent }
+  to { border-color: #facc15 }
+}

@@ -1,0 +1,180 @@
+/* 🌌 Projects Section */
+.projects-section {
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #f9fafb;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Glows */
+.projects-section::before,
+.projects-section::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+.projects-section::before {
+  top: -120px;
+  left: -160px;
+  width: 320px;
+  height: 320px;
+  background: #60a5fa44;
+}
+
+.projects-section::after {
+  bottom: -120px;
+  right: -150px;
+  width: 350px;
+  height: 350px;
+  background: #facc1544;
+}
+
+.projects-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* 🌟 Section Title */
+.section-title {
+  font-size: 2.7rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #facc15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 6s infinite ease;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #d1d5db;
+  margin-bottom: 50px;
+  font-weight: 500;
+}
+
+/* 🌟 Projects Layout */
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* 🌟 Project Card */
+.project-card {
+  flex: 1;
+  min-width: 280px;
+  background: #1f2937;
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.6);
+  text-align: left;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Neon Border Glow */
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 2px;
+  background: linear-gradient(135deg, #60a5fa, #facc15, #a78bfa);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.8);
+}
+
+/* 🌟 Title */
+.project-title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #facc15;
+  border-left: 4px solid #60a5fa;
+  padding-left: 10px;
+}
+
+/* 🌟 Description */
+.project-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d1d5db;
+  margin-bottom: 12px;
+}
+
+/* 🌟 Tech Stack */
+.project-tech {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-bottom: 15px;
+}
+
+/* 🌟 Buttons */
+.project-links {
+  margin-top: 15px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  background: linear-gradient(90deg, #374151, #1f2937);
+  color: #f9fafb;
+  border: 1px solid #374151;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #4b5563, #374151);
+  border-color: #60a5fa;
+  box-shadow: 0 0 12px #60a5fa66;
+}
+
+/* Demo Button */
+.btn-demo {
+  background: linear-gradient(90deg, #2563eb, #4f46e5);
+  color: #fff;
+  border: none;
+  box-shadow: 0px 0px 10px #2563eb55;
+}
+
+.btn-demo:hover {
+  background: linear-gradient(90deg, #1d4ed8, #3730a3);
+  box-shadow: 0px 0px 18px #2563ebaa;
+  transform: scale(1.05);
+}
+
+/* 🌟 Gradient Animation */
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
